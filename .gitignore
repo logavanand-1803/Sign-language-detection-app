@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data created by the app while you use it (do NOT commit these)
+data/
+data.pickle
+model.p
+users.json
+settings.json
+messages.json
+classes.json
+learn_content/
+google_credentials.json
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+# Sign Language Detector Studio - Python dependencies
+# Tested on Python 3.12 (Linux). Python 3.10 - 3.12 is recommended.
+
+# IMPORTANT: this app uses MediaPipe's classic `mp.solutions.hands` API.
+# Newer MediaPipe releases (0.10.30 and later) removed it, so keep this pin.
+mediapipe==0.10.21
+
+# MediaPipe 0.10.21 needs NumPy 1.x. OpenCV (cv2) is installed together with MediaPipe.
+numpy<2
+
+scikit-learn
+Pillow
