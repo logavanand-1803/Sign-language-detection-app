@@ -31,7 +31,7 @@ to training a model to using it, with separate screens for **admins** (who build
 
 ---
 
-## 🧠 How it works (in plain words)
+## 🧠 How it works 
 
 1. **MediaPipe** finds your hand(s) in a picture and gives 21 key points per hand.
 2. Those points are turned into **84 numbers** (2 hands × 21 points × x/y).
