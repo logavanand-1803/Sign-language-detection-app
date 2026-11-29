@@ -159,6 +159,5 @@ Python · Tkinter · MediaPipe · OpenCV · scikit-learn · NumPy · Pillow
 
 ## 🤝 Contributing
 Ideas, bug reports and pull requests are welcome. Please check **KNOWN_ISSUES.md** first – there are plenty of good starter tasks in there.
-
 ## 📄 Licence
 Add the licence you prefer (for example MIT) as a `LICENSE` file.
